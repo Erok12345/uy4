@@ -1,0 +1,35 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 60px;
+}
+
+#yourBtn {
+    background-color: orange;
+    padding: 15px 20px;
+}
+
+#myBtn {
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+}
